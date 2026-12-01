@@ -1,0 +1,2194 @@
+{
+  "audio": "narasi-ep06-full.wav",
+  "duration": 202.3,
+  "language": "id",
+  "words": [
+    {
+      "word": "Gua",
+      "start": 0.0,
+      "end": 0.54
+    },
+    {
+      "word": "bayar",
+      "start": 0.54,
+      "end": 0.9
+    },
+    {
+      "word": "asuransi",
+      "start": 0.9,
+      "end": 1.7
+    },
+    {
+      "word": "150",
+      "start": 1.7,
+      "end": 2.34
+    },
+    {
+      "word": "ribu",
+      "start": 2.34,
+      "end": 3.1
+    },
+    {
+      "word": "sebulan,",
+      "start": 3.1,
+      "end": 3.66
+    },
+    {
+      "word": "setahun",
+      "start": 3.96,
+      "end": 4.62
+    },
+    {
+      "word": "1",
+      "start": 4.62,
+      "end": 5.18
+    },
+    {
+      "word": ",8",
+      "start": 5.18,
+      "end": 5.72
+    },
+    {
+      "word": "juta.",
+      "start": 5.72,
+      "end": 6.12
+    },
+    {
+      "word": "Pas",
+      "start": 6.76,
+      "end": 6.96
+    },
+    {
+      "word": "gua",
+      "start": 6.96,
+      "end": 7.18
+    },
+    {
+      "word": "sakit",
+      "start": 7.18,
+      "end": 7.72
+    },
+    {
+      "word": "terus",
+      "start": 7.72,
+      "end": 7.96
+    },
+    {
+      "word": "klaim,",
+      "start": 7.96,
+      "end": 8.38
+    },
+    {
+      "word": "ditolak.",
+      "start": 8.94,
+      "end": 9.66
+    },
+    {
+      "word": "Semuanya",
+      "start": 10.12,
+      "end": 10.76
+    },
+    {
+      "word": "ditolak.",
+      "start": 10.76,
+      "end": 11.58
+    },
+    {
+      "word": "Tenang,",
+      "start": 12.46,
+      "end": 12.98
+    },
+    {
+      "word": "Mas",
+      "start": 13.06,
+      "end": 13.18
+    },
+    {
+      "word": "Pico,",
+      "start": 13.18,
+      "end": 13.5
+    },
+    {
+      "word": "semua",
+      "start": 13.96,
+      "end": 14.36
+    },
+    {
+      "word": "dicover.",
+      "start": 14.36,
+      "end": 14.88
+    },
+    {
+      "word": "Sakit",
+      "start": 15.38,
+      "end": 15.84
+    },
+    {
+      "word": "dicover.",
+      "start": 15.84,
+      "end": 16.34
+    },
+    {
+      "word": "Kecelakaan",
+      "start": 16.78,
+      "end": 17.4
+    },
+    {
+      "word": "dicover.",
+      "start": 17.4,
+      "end": 17.9
+    },
+    {
+      "word": "Hp",
+      "start": 18.4,
+      "end": 18.68
+    },
+    {
+      "word": "jatoh",
+      "start": 18.68,
+      "end": 19.08
+    },
+    {
+      "word": "dicover.",
+      "start": 19.08,
+      "end": 19.66
+    },
+    {
+      "word": "Beneran",
+      "start": 20.42,
+      "end": 20.84
+    },
+    {
+      "word": "semua.",
+      "start": 20.84,
+      "end": 21.22
+    },
+    {
+      "word": "Kalau",
+      "start": 21.84,
+      "end": 22.04
+    },
+    {
+      "word": "gua",
+      "start": 22.04,
+      "end": 22.2
+    },
+    {
+      "word": "jatoh",
+      "start": 22.2,
+      "end": 22.42
+    },
+    {
+      "word": "dari",
+      "start": 22.42,
+      "end": 22.6
+    },
+    {
+      "word": "kasur,",
+      "start": 22.6,
+      "end": 23.0
+    },
+    {
+      "word": "dicover.",
+      "start": 23.44,
+      "end": 23.9
+    },
+    {
+      "word": "Kalau",
+      "start": 24.52,
+      "end": 24.76
+    },
+    {
+      "word": "gua",
+      "start": 24.76,
+      "end": 24.92
+    },
+    {
+      "word": "kesandung",
+      "start": 24.92,
+      "end": 25.32
+    },
+    {
+      "word": "kabel,",
+      "start": 25.32,
+      "end": 25.66
+    },
+    {
+      "word": "dicover.",
+      "start": 26.1,
+      "end": 26.8
+    },
+    {
+      "word": "Pokoknya",
+      "start": 27.34,
+      "end": 27.9
+    },
+    {
+      "word": "semua.",
+      "start": 27.9,
+      "end": 28.28
+    },
+    {
+      "word": "Wah,",
+      "start": 28.28,
+      "end": 28.54
+    },
+    {
+      "word": "murah.",
+      "start": 29.64,
+      "end": 30.3
+    },
+    {
+      "word": "Preminya",
+      "start": 30.68,
+      "end": 31.12
+    },
+    {
+      "word": "berapa?",
+      "start": 31.12,
+      "end": 31.44
+    },
+    {
+      "word": "Cuma",
+      "start": 32.14,
+      "end": 32.42
+    },
+    {
+      "word": "150",
+      "start": 32.42,
+      "end": 32.92
+    },
+    {
+      "word": "ribu",
+      "start": 32.92,
+      "end": 33.62
+    },
+    {
+      "word": "sebulan.",
+      "start": 33.62,
+      "end": 34.24
+    },
+    {
+      "word": "Lebih",
+      "start": 34.6,
+      "end": 34.88
+    },
+    {
+      "word": "murah",
+      "start": 34.88,
+      "end": 35.22
+    },
+    {
+      "word": "dari",
+      "start": 35.22,
+      "end": 35.42
+    },
+    {
+      "word": "jajan",
+      "start": 35.42,
+      "end": 35.82
+    },
+    {
+      "word": "lo.",
+      "start": 35.82,
+      "end": 35.98
+    },
+    {
+      "word": "Gua",
+      "start": 36.64,
+      "end": 37.0
+    },
+    {
+      "word": "tanda",
+      "start": 37.0,
+      "end": 37.16
+    },
+    {
+      "word": "tangan.",
+      "start": 37.16,
+      "end": 37.54
+    },
+    {
+      "word": "Mana",
+      "start": 37.96,
+      "end": 38.12
+    },
+    {
+      "word": "kontraknya?",
+      "start": 38.12,
+      "end": 38.62
+    },
+    {
+      "word": "Halo",
+      "start": 39.42,
+      "end": 39.64
+    },
+    {
+      "word": "mbak,",
+      "start": 39.64,
+      "end": 39.86
+    },
+    {
+      "word": "gua",
+      "start": 40.16,
+      "end": 40.28
+    },
+    {
+      "word": "mau",
+      "start": 40.28,
+      "end": 40.44
+    },
+    {
+      "word": "klaim.",
+      "start": 40.44,
+      "end": 40.76
+    },
+    {
+      "word": "Gua",
+      "start": 41.04,
+      "end": 41.32
+    },
+    {
+      "word": "demam",
+      "start": 41.32,
+      "end": 41.62
+    },
+    {
+      "word": "berobat",
+      "start": 41.62,
+      "end": 42.1
+    },
+    {
+      "word": "500",
+      "start": 42.1,
+      "end": 42.42
+    },
+    {
+      "word": "ribu.",
+      "start": 42.42,
+      "end": 42.92
+    },
+    {
+      "word": "Mohon",
+      "start": 43.48,
+      "end": 43.82
+    },
+    {
+      "word": "maaf,",
+      "start": 43.82,
+      "end": 44.14
+    },
+    {
+      "word": "klaim",
+      "start": 44.38,
+      "end": 44.58
+    },
+    {
+      "word": "bapak",
+      "start": 44.58,
+      "end": 44.86
+    },
+    {
+      "word": "ditolak.",
+      "start": 44.86,
+      "end": 45.32
+    },
+    {
+      "word": "Penyakit",
+      "start": 45.62,
+      "end": 45.98
+    },
+    {
+      "word": "bapak",
+      "start": 45.98,
+      "end": 46.34
+    },
+    {
+      "word": "masuk",
+      "start": 46.34,
+      "end": 46.66
+    },
+    {
+      "word": "masa",
+      "start": 46.66,
+      "end": 46.96
+    },
+    {
+      "word": "tunggu",
+      "start": 46.96,
+      "end": 47.32
+    },
+    {
+      "word": "30",
+      "start": 47.32,
+      "end": 47.58
+    },
+    {
+      "word": "hari.",
+      "start": 47.58,
+      "end": 48.0
+    },
+    {
+      "word": "Bapak",
+      "start": 48.36,
+      "end": 48.72
+    },
+    {
+      "word": "sakit",
+      "start": 48.72,
+      "end": 49.08
+    },
+    {
+      "word": "di",
+      "start": 49.08,
+      "end": 49.24
+    },
+    {
+      "word": "hari",
+      "start": 49.24,
+      "end": 49.4
+    },
+    {
+      "word": "ke",
+      "start": 49.4,
+      "end": 49.54
+    },
+    {
+      "word": "29.",
+      "start": 49.54,
+      "end": 49.84
+    },
+    {
+      "word": "Hari",
+      "start": 50.76,
+      "end": 51.16
+    },
+    {
+      "word": "ke",
+      "start": 51.16,
+      "end": 51.32
+    },
+    {
+      "word": "29?",
+      "start": 51.32,
+      "end": 51.84
+    },
+    {
+      "word": "Kurang",
+      "start": 52.82,
+      "end": 53.26
+    },
+    {
+      "word": "sehari.",
+      "start": 53.26,
+      "end": 53.86
+    },
+    {
+      "word": "Betul",
+      "start": 54.56,
+      "end": 55.0
+    },
+    {
+      "word": "pak.",
+      "start": 55.0,
+      "end": 55.14
+    },
+    {
+      "word": "Syarat",
+      "start": 55.58,
+      "end": 55.78
+    },
+    {
+      "word": "dan",
+      "start": 55.78,
+      "end": 55.98
+    },
+    {
+      "word": "ketentuan",
+      "start": 55.98,
+      "end": 56.36
+    },
+    {
+      "word": "berlaku.",
+      "start": 56.36,
+      "end": 56.74
+    },
+    {
+      "word": "Mbak,",
+      "start": 56.74,
+      "end": 57.76
+    },
+    {
+      "word": "demam",
+      "start": 58.02,
+      "end": 58.26
+    },
+    {
+      "word": "gua",
+      "start": 58.26,
+      "end": 58.42
+    },
+    {
+      "word": "ga",
+      "start": 58.42,
+      "end": 58.56
+    },
+    {
+      "word": "bisa",
+      "start": 58.56,
+      "end": 58.76
+    },
+    {
+      "word": "disuruh",
+      "start": 58.76,
+      "end": 59.04
+    },
+    {
+      "word": "nunggu",
+      "start": 59.04,
+      "end": 59.26
+    },
+    {
+      "word": "sehari",
+      "start": 59.26,
+      "end": 59.54
+    },
+    {
+      "word": "lagi.",
+      "start": 59.54,
+      "end": 59.92
+    },
+    {
+      "word": "Silahkan",
+      "start": 60.42,
+      "end": 60.96
+    },
+    {
+      "word": "sakit",
+      "start": 60.96,
+      "end": 61.22
+    },
+    {
+      "word": "lagi",
+      "start": 61.22,
+      "end": 61.4
+    },
+    {
+      "word": "besok",
+      "start": 61.4,
+      "end": 61.68
+    },
+    {
+      "word": "pak.",
+      "start": 61.68,
+      "end": 61.84
+    },
+    {
+      "word": "Besok",
+      "start": 62.14,
+      "end": 62.48
+    },
+    {
+      "word": "sudah",
+      "start": 62.48,
+      "end": 62.68
+    },
+    {
+      "word": "hari",
+      "start": 62.68,
+      "end": 62.9
+    },
+    {
+      "word": "ke",
+      "start": 62.9,
+      "end": 62.98
+    },
+    {
+      "word": "30.",
+      "start": 62.98,
+      "end": 63.26
+    },
+    {
+      "word": "Oke,",
+      "start": 63.94,
+      "end": 64.62
+    },
+    {
+      "word": "gua",
+      "start": 64.98,
+      "end": 65.14
+    },
+    {
+      "word": "hitung",
+      "start": 65.14,
+      "end": 65.36
+    },
+    {
+      "word": "-hitung",
+      "start": 65.36,
+      "end": 65.54
+    },
+    {
+      "word": "dulu.",
+      "start": 65.54,
+      "end": 65.84
+    },
+    {
+      "word": "Premi",
+      "start": 66.3,
+      "end": 66.8
+    },
+    {
+      "word": "150",
+      "start": 66.8,
+      "end": 67.34
+    },
+    {
+      "word": "ribu",
+      "start": 67.34,
+      "end": 68.28
+    },
+    {
+      "word": "kali",
+      "start": 68.28,
+      "end": 68.8
+    },
+    {
+      "word": "12",
+      "start": 68.8,
+      "end": 69.24
+    },
+    {
+      "word": "bulan.",
+      "start": 69.24,
+      "end": 69.72
+    },
+    {
+      "word": "Sama",
+      "start": 70.02,
+      "end": 70.34
+    },
+    {
+      "word": "dengan",
+      "start": 70.34,
+      "end": 70.58
+    },
+    {
+      "word": "1",
+      "start": 70.58,
+      "end": 71.2
+    },
+    {
+      "word": ",8",
+      "start": 71.2,
+      "end": 71.8
+    },
+    {
+      "word": "juta",
+      "start": 71.8,
+      "end": 72.08
+    },
+    {
+      "word": "setahun.",
+      "start": 72.08,
+      "end": 72.54
+    },
+    {
+      "word": "1",
+      "start": 72.98,
+      "end": 73.48
+    },
+    {
+      "word": ",8",
+      "start": 73.48,
+      "end": 74.08
+    },
+    {
+      "word": "juta",
+      "start": 74.08,
+      "end": 74.34
+    },
+    {
+      "word": "itu",
+      "start": 74.34,
+      "end": 74.72
+    },
+    {
+      "word": "600",
+      "start": 74.72,
+      "end": 75.52
+    },
+    {
+      "word": "bungkus",
+      "start": 75.52,
+      "end": 76.18
+    },
+    {
+      "word": "mi.",
+      "start": 76.18,
+      "end": 76.48
+    },
+    {
+      "word": "Sebulan",
+      "start": 77.0,
+      "end": 77.6
+    },
+    {
+      "word": "150",
+      "start": 77.6,
+      "end": 78.06
+    },
+    {
+      "word": "ribu",
+      "start": 78.06,
+      "end": 78.94
+    },
+    {
+      "word": "itu",
+      "start": 78.94,
+      "end": 79.4
+    },
+    {
+      "word": "50",
+      "start": 79.4,
+      "end": 79.8
+    },
+    {
+      "word": "bungkus",
+      "start": 79.8,
+      "end": 80.14
+    },
+    {
+      "word": "mi.",
+      "start": 80.14,
+      "end": 80.48
+    },
+    {
+      "word": "Terus,",
+      "start": 81.0,
+      "end": 81.46
+    },
+    {
+      "word": "hape",
+      "start": 81.64,
+      "end": 81.8
+    },
+    {
+      "word": "gua",
+      "start": 81.8,
+      "end": 81.96
+    },
+    {
+      "word": "jatoh",
+      "start": 81.96,
+      "end": 82.4
+    },
+    {
+      "word": "layar",
+      "start": 82.4,
+      "end": 82.98
+    },
+    {
+      "word": "retak.",
+      "start": 82.98,
+      "end": 83.28
+    },
+    {
+      "word": "2",
+      "start": 83.28,
+      "end": 83.76
+    },
+    {
+      "word": "juta.",
+      "start": 83.76,
+      "end": 84.14
+    },
+    {
+      "word": "Gua",
+      "start": 84.38,
+      "end": 84.62
+    },
+    {
+      "word": "klaim.",
+      "start": 84.62,
+      "end": 84.9
+    },
+    {
+      "word": "Ditolak.",
+      "start": 85.2,
+      "end": 85.8
+    },
+    {
+      "word": "Kerusakan",
+      "start": 86.3,
+      "end": 86.88
+    },
+    {
+      "word": "akibat",
+      "start": 86.88,
+      "end": 87.38
+    },
+    {
+      "word": "kelalayan",
+      "start": 87.38,
+      "end": 87.76
+    },
+    {
+      "word": "sendiri.",
+      "start": 87.76,
+      "end": 88.16
+    },
+    {
+      "word": "Kelalayan.",
+      "start": 88.78,
+      "end": 89.54
+    },
+    {
+      "word": "Hape",
+      "start": 90.0,
+      "end": 90.26
+    },
+    {
+      "word": "nya",
+      "start": 90.26,
+      "end": 90.42
+    },
+    {
+      "word": "jatoh",
+      "start": 90.42,
+      "end": 90.68
+    },
+    {
+      "word": "dari",
+      "start": 90.68,
+      "end": 90.86
+    },
+    {
+      "word": "sakum,",
+      "start": 90.86,
+      "end": 91.42
+    },
+    {
+      "word": "bak.",
+      "start": 91.48,
+      "end": 91.56
+    },
+    {
+      "word": "Itu",
+      "start": 92.04,
+      "end": 92.34
+    },
+    {
+      "word": "definisi",
+      "start": 92.34,
+      "end": 92.82
+    },
+    {
+      "word": "kelalayan",
+      "start": 92.82,
+      "end": 93.4
+    },
+    {
+      "word": "pak.",
+      "start": 93.4,
+      "end": 93.68
+    },
+    {
+      "word": "Terus",
+      "start": 94.22,
+      "end": 94.66
+    },
+    {
+      "word": "motor",
+      "start": 94.66,
+      "end": 94.88
+    },
+    {
+      "word": "gua",
+      "start": 94.88,
+      "end": 95.14
+    },
+    {
+      "word": "lecet.",
+      "start": 95.14,
+      "end": 95.6
+    },
+    {
+      "word": "Gua",
+      "start": 95.82,
+      "end": 96.04
+    },
+    {
+      "word": "klaim.",
+      "start": 96.04,
+      "end": 96.34
+    },
+    {
+      "word": "Ditolak.",
+      "start": 96.68,
+      "end": 97.24
+    },
+    {
+      "word": "Lecet",
+      "start": 97.64,
+      "end": 98.08
+    },
+    {
+      "word": "bukan",
+      "start": 98.08,
+      "end": 98.26
+    },
+    {
+      "word": "kecelakaan.",
+      "start": 98.26,
+      "end": 99.06
+    },
+    {
+      "word": "Jadi",
+      "start": 99.38,
+      "end": 99.76
+    },
+    {
+      "word": "apa",
+      "start": 99.76,
+      "end": 100.4
+    },
+    {
+      "word": "yang",
+      "start": 100.4,
+      "end": 100.64
+    },
+    {
+      "word": "bisa",
+      "start": 100.64,
+      "end": 100.84
+    },
+    {
+      "word": "diklaim?",
+      "start": 100.84,
+      "end": 101.26
+    },
+    {
+      "word": "Oke,",
+      "start": 102.2,
+      "end": 102.7
+    },
+    {
+      "word": "sakit",
+      "start": 103.22,
+      "end": 103.66
+    },
+    {
+      "word": "lagi",
+      "start": 103.66,
+      "end": 103.92
+    },
+    {
+      "word": "besok.",
+      "start": 103.92,
+      "end": 104.32
+    },
+    {
+      "word": "Hari",
+      "start": 104.62,
+      "end": 104.82
+    },
+    {
+      "word": "ke",
+      "start": 104.82,
+      "end": 104.94
+    },
+    {
+      "word": "30.",
+      "start": 104.94,
+      "end": 105.28
+    },
+    {
+      "word": "Gua",
+      "start": 105.88,
+      "end": 106.22
+    },
+    {
+      "word": "atur.",
+      "start": 106.22,
+      "end": 106.6
+    },
+    {
+      "word": "Gua",
+      "start": 107.0,
+      "end": 107.24
+    },
+    {
+      "word": "ke",
+      "start": 107.24,
+      "end": 107.3
+    },
+    {
+      "word": "hujanan.",
+      "start": 107.3,
+      "end": 107.82
+    },
+    {
+      "word": "Minum",
+      "start": 108.18,
+      "end": 108.42
+    },
+    {
+      "word": "es.",
+      "start": 108.42,
+      "end": 108.74
+    },
+    {
+      "word": "Begadang",
+      "start": 109.02,
+      "end": 109.54
+    },
+    {
+      "word": "semalaman.",
+      "start": 109.54,
+      "end": 110.12
+    },
+    {
+      "word": "Hah?",
+      "start": 110.12,
+      "end": 110.74
+    },
+    {
+      "word": "Gua",
+      "start": 111.1,
+      "end": 111.42
+    },
+    {
+      "word": "udah",
+      "start": 111.42,
+      "end": 111.6
+    },
+    {
+      "word": "usaha.",
+      "start": 111.6,
+      "end": 112.06
+    },
+    {
+      "word": "Kok",
+      "start": 112.4,
+      "end": 112.46
+    },
+    {
+      "word": "malah",
+      "start": 112.46,
+      "end": 112.74
+    },
+    {
+      "word": "sehat?",
+      "start": 112.74,
+      "end": 113.16
+    },
+    {
+      "word": "Halombak.",
+      "start": 113.68,
+      "end": 114.1
+    },
+    {
+      "word": "Hari",
+      "start": 114.38,
+      "end": 114.56
+    },
+    {
+      "word": "ini",
+      "start": 114.56,
+      "end": 114.74
+    },
+    {
+      "word": "hari",
+      "start": 114.74,
+      "end": 114.9
+    },
+    {
+      "word": "ke",
+      "start": 114.9,
+      "end": 115.02
+    },
+    {
+      "word": "30.",
+      "start": 115.02,
+      "end": 115.36
+    },
+    {
+      "word": "Gua",
+      "start": 115.76,
+      "end": 116.0
+    },
+    {
+      "word": "demam.",
+      "start": 116.0,
+      "end": 116.28
+    },
+    {
+      "word": "Klaim.",
+      "start": 116.58,
+      "end": 116.9
+    },
+    {
+      "word": "Ditolak.",
+      "start": 117.56,
+      "end": 118.06
+    },
+    {
+      "word": "Sakit",
+      "start": 118.48,
+      "end": 118.78
+    },
+    {
+      "word": "karena",
+      "start": 118.78,
+      "end": 119.0
+    },
+    {
+      "word": "hujan",
+      "start": 119.0,
+      "end": 119.4
+    },
+    {
+      "word": "tidak",
+      "start": 119.4,
+      "end": 119.64
+    },
+    {
+      "word": "termasuk.",
+      "start": 119.64,
+      "end": 120.18
+    },
+    {
+      "word": "Hujan?",
+      "start": 120.56,
+      "end": 121.22
+    },
+    {
+      "word": "Terus",
+      "start": 121.6,
+      "end": 121.82
+    },
+    {
+      "word": "sakit",
+      "start": 121.82,
+      "end": 122.1
+    },
+    {
+      "word": "yang",
+      "start": 122.1,
+      "end": 122.2
+    },
+    {
+      "word": "termasuk",
+      "start": 122.2,
+      "end": 122.58
+    },
+    {
+      "word": "itu",
+      "start": 122.58,
+      "end": 122.72
+    },
+    {
+      "word": "sakit",
+      "start": 122.72,
+      "end": 122.98
+    },
+    {
+      "word": "karena",
+      "start": 122.98,
+      "end": 123.22
+    },
+    {
+      "word": "apa?",
+      "start": 123.22,
+      "end": 123.52
+    },
+    {
+      "word": "Sakit",
+      "start": 123.88,
+      "end": 124.18
+    },
+    {
+      "word": "karena",
+      "start": 124.18,
+      "end": 124.48
+    },
+    {
+      "word": "disuruh.",
+      "start": 124.48,
+      "end": 125.26
+    },
+    {
+      "word": "Silahkan",
+      "start": 125.68,
+      "end": 126.26
+    },
+    {
+      "word": "baca",
+      "start": 126.26,
+      "end": 126.52
+    },
+    {
+      "word": "halaman",
+      "start": 126.52,
+      "end": 126.84
+    },
+    {
+      "word": "47,",
+      "start": 126.84,
+      "end": 127.14
+    },
+    {
+      "word": "pak.",
+      "start": 127.44,
+      "end": 127.62
+    },
+    {
+      "word": "Ini",
+      "start": 128.58,
+      "end": 129.02
+    },
+    {
+      "word": "yang",
+      "start": 129.02,
+      "end": 129.68
+    },
+    {
+      "word": "dicover",
+      "start": 129.68,
+      "end": 130.18
+    },
+    {
+      "word": "cuma",
+      "start": 130.18,
+      "end": 130.5
+    },
+    {
+      "word": "2",
+      "start": 130.5,
+      "end": 130.74
+    },
+    {
+      "word": "halaman.",
+      "start": 130.74,
+      "end": 131.28
+    },
+    {
+      "word": "Yang",
+      "start": 131.8,
+      "end": 132.34
+    },
+    {
+      "word": "nggak",
+      "start": 132.34,
+      "end": 132.82
+    },
+    {
+      "word": "dicover",
+      "start": 132.82,
+      "end": 133.36
+    },
+    {
+      "word": "48",
+      "start": 133.36,
+      "end": 134.3
+    },
+    {
+      "word": "halaman.",
+      "start": 134.3,
+      "end": 135.24
+    },
+    {
+      "word": "Tidak",
+      "start": 135.24,
+      "end": 136.38
+    },
+    {
+      "word": "termasuk.",
+      "start": 136.38,
+      "end": 136.98
+    },
+    {
+      "word": "Sakit",
+      "start": 137.42,
+      "end": 137.94
+    },
+    {
+      "word": "karena",
+      "start": 137.94,
+      "end": 138.16
+    },
+    {
+      "word": "hujan.",
+      "start": 138.16,
+      "end": 138.68
+    },
+    {
+      "word": "Sakit",
+      "start": 139.16,
+      "end": 139.68
+    },
+    {
+      "word": "karena",
+      "start": 139.68,
+      "end": 139.96
+    },
+    {
+      "word": "panas.",
+      "start": 139.96,
+      "end": 140.54
+    },
+    {
+      "word": "Sakit",
+      "start": 141.0,
+      "end": 141.52
+    },
+    {
+      "word": "karena",
+      "start": 141.52,
+      "end": 141.78
+    },
+    {
+      "word": "begadang.",
+      "start": 141.78,
+      "end": 142.32
+    },
+    {
+      "word": "Kecelakaan",
+      "start": 142.88,
+      "end": 143.62
+    },
+    {
+      "word": "karena",
+      "start": 143.62,
+      "end": 143.9
+    },
+    {
+      "word": "lupa.",
+      "start": 143.9,
+      "end": 144.2
+    },
+    {
+      "word": "Dan",
+      "start": 144.76,
+      "end": 145.16
+    },
+    {
+      "word": "sakit",
+      "start": 145.16,
+      "end": 146.14
+    },
+    {
+      "word": "karena",
+      "start": 146.14,
+      "end": 146.42
+    },
+    {
+      "word": "hari",
+      "start": 146.42,
+      "end": 146.64
+    },
+    {
+      "word": "senin.",
+      "start": 146.64,
+      "end": 146.96
+    },
+    {
+      "word": "Oke,",
+      "start": 147.6,
+      "end": 148.12
+    },
+    {
+      "word": "gua",
+      "start": 148.32,
+      "end": 148.44
+    },
+    {
+      "word": "coba",
+      "start": 148.44,
+      "end": 148.72
+    },
+    {
+      "word": "klaim",
+      "start": 148.72,
+      "end": 148.94
+    },
+    {
+      "word": "yang",
+      "start": 148.94,
+      "end": 149.08
+    },
+    {
+      "word": "lain.",
+      "start": 149.08,
+      "end": 149.32
+    },
+    {
+      "word": "Tanaman",
+      "start": 149.78,
+      "end": 150.08
+    },
+    {
+      "word": "gua",
+      "start": 150.08,
+      "end": 150.32
+    },
+    {
+      "word": "layu.",
+      "start": 150.32,
+      "end": 150.68
+    },
+    {
+      "word": "Klaim.",
+      "start": 150.98,
+      "end": 151.24
+    },
+    {
+      "word": "Ditolak.",
+      "start": 151.8,
+      "end": 152.24
+    },
+    {
+      "word": "Tanaman",
+      "start": 152.6,
+      "end": 153.04
+    },
+    {
+      "word": "bukan",
+      "start": 153.04,
+      "end": 153.28
+    },
+    {
+      "word": "tertanggung.",
+      "start": 153.28,
+      "end": 153.88
+    },
+    {
+      "word": "Helm",
+      "start": 154.52,
+      "end": 154.9
+    },
+    {
+      "word": "gua",
+      "start": 154.9,
+      "end": 155.04
+    },
+    {
+      "word": "ilang.",
+      "start": 155.04,
+      "end": 155.38
+    },
+    {
+      "word": "Klaim.",
+      "start": 155.72,
+      "end": 156.02
+    },
+    {
+      "word": "Ditolak.",
+      "start": 156.68,
+      "end": 157.16
+    },
+    {
+      "word": "Hilang",
+      "start": 157.62,
+      "end": 157.98
+    },
+    {
+      "word": "bukan",
+      "start": 157.98,
+      "end": 158.2
+    },
+    {
+      "word": "rusak.",
+      "start": 158.2,
+      "end": 158.64
+    },
+    {
+      "word": "Sandal",
+      "start": 159.36,
+      "end": 159.76
+    },
+    {
+      "word": "gua",
+      "start": 159.76,
+      "end": 159.9
+    },
+    {
+      "word": "putus.",
+      "start": 159.9,
+      "end": 160.34
+    },
+    {
+      "word": "Klaim.",
+      "start": 160.78,
+      "end": 161.02
+    },
+    {
+      "word": "Ditolak.",
+      "start": 161.66,
+      "end": 162.2
+    },
+    {
+      "word": "Sandal",
+      "start": 162.66,
+      "end": 163.0
+    },
+    {
+      "word": "jepit",
+      "start": 163.0,
+      "end": 163.28
+    },
+    {
+      "word": "tidak",
+      "start": 163.28,
+      "end": 163.5
+    },
+    {
+      "word": "termasuk.",
+      "start": 163.5,
+      "end": 164.02
+    },
+    {
+      "word": "Terus",
+      "start": 164.02,
+      "end": 165.04
+    },
+    {
+      "word": "gua",
+      "start": 165.04,
+      "end": 165.26
+    },
+    {
+      "word": "harus",
+      "start": 165.26,
+      "end": 165.5
+    },
+    {
+      "word": "ngapain",
+      "start": 165.5,
+      "end": 165.92
+    },
+    {
+      "word": "biar",
+      "start": 165.92,
+      "end": 166.16
+    },
+    {
+      "word": "bisa",
+      "start": 166.16,
+      "end": 166.34
+    },
+    {
+      "word": "klaim.",
+      "start": 166.34,
+      "end": 166.66
+    },
+    {
+      "word": "Terus",
+      "start": 167.34,
+      "end": 167.96
+    },
+    {
+      "word": "apa",
+      "start": 167.96,
+      "end": 168.8
+    },
+    {
+      "word": "yang",
+      "start": 168.8,
+      "end": 169.08
+    },
+    {
+      "word": "beneran",
+      "start": 169.08,
+      "end": 169.54
+    },
+    {
+      "word": "dicover?",
+      "start": 169.54,
+      "end": 169.96
+    },
+    {
+      "word": "Ada",
+      "start": 170.54,
+      "end": 170.96
+    },
+    {
+      "word": "dong",
+      "start": 170.96,
+      "end": 171.4
+    },
+    {
+      "word": "kalo",
+      "start": 171.4,
+      "end": 172.1
+    },
+    {
+      "word": "Mas",
+      "start": 172.1,
+      "end": 172.44
+    },
+    {
+      "word": "Pico",
+      "start": 172.44,
+      "end": 172.8
+    },
+    {
+      "word": "ketabrak",
+      "start": 172.8,
+      "end": 173.3
+    },
+    {
+      "word": "meteor",
+      "start": 173.3,
+      "end": 173.84
+    },
+    {
+      "word": "di",
+      "start": 173.84,
+      "end": 174.38
+    },
+    {
+      "word": "hari",
+      "start": 174.38,
+      "end": 174.64
+    },
+    {
+      "word": "Selasa",
+      "start": 174.64,
+      "end": 175.16
+    },
+    {
+      "word": "pas",
+      "start": 175.16,
+      "end": 175.86
+    },
+    {
+      "word": "bulan",
+      "start": 175.86,
+      "end": 176.24
+    },
+    {
+      "word": "Purnama.",
+      "start": 176.24,
+      "end": 176.64
+    },
+    {
+      "word": "Terus",
+      "start": 177.2,
+      "end": 177.98
+    },
+    {
+      "word": "premi",
+      "start": 177.98,
+      "end": 178.6
+    },
+    {
+      "word": "gua",
+      "start": 178.6,
+      "end": 178.88
+    },
+    {
+      "word": "1",
+      "start": 178.88,
+      "end": 179.18
+    },
+    {
+      "word": ",8",
+      "start": 179.18,
+      "end": 179.72
+    },
+    {
+      "word": "juta",
+      "start": 179.72,
+      "end": 180.0
+    },
+    {
+      "word": "kemana?",
+      "start": 180.0,
+      "end": 180.4
+    },
+    {
+      "word": "Buat",
+      "start": 181.24,
+      "end": 181.6
+    },
+    {
+      "word": "operasional,",
+      "start": 181.6,
+      "end": 182.3
+    },
+    {
+      "word": "Mas.",
+      "start": 182.54,
+      "end": 182.72
+    },
+    {
+      "word": "Oh",
+      "start": 183.56,
+      "end": 183.8
+    },
+    {
+      "word": "iya,",
+      "start": 183.8,
+      "end": 184.28
+    },
+    {
+      "word": "komisi",
+      "start": 184.7,
+      "end": 184.96
+    },
+    {
+      "word": "saya",
+      "start": 184.96,
+      "end": 185.32
+    },
+    {
+      "word": "sudah",
+      "start": 185.32,
+      "end": 185.6
+    },
+    {
+      "word": "cair.",
+      "start": 185.6,
+      "end": 186.0
+    },
+    {
+      "word": "Terima",
+      "start": 186.46,
+      "end": 186.68
+    },
+    {
+      "word": "kasih,",
+      "start": 186.68,
+      "end": 187.0
+    },
+    {
+      "word": "Mas",
+      "start": 187.12,
+      "end": 187.22
+    },
+    {
+      "word": "Pico.",
+      "start": 187.22,
+      "end": 187.56
+    },
+    {
+      "word": "Jadi",
+      "start": 188.52,
+      "end": 188.86
+    },
+    {
+      "word": "gua",
+      "start": 188.86,
+      "end": 189.12
+    },
+    {
+      "word": "bayar",
+      "start": 189.12,
+      "end": 189.52
+    },
+    {
+      "word": "1",
+      "start": 189.52,
+      "end": 189.94
+    },
+    {
+      "word": ",8",
+      "start": 189.94,
+      "end": 190.6
+    },
+    {
+      "word": "juta",
+      "start": 190.6,
+      "end": 190.9
+    },
+    {
+      "word": "setahun.",
+      "start": 190.9,
+      "end": 191.48
+    },
+    {
+      "word": "Buat",
+      "start": 191.62,
+      "end": 192.1
+    },
+    {
+      "word": "didoain",
+      "start": 192.1,
+      "end": 192.56
+    },
+    {
+      "word": "gak",
+      "start": 192.56,
+      "end": 192.74
+    },
+    {
+      "word": "ketabrak",
+      "start": 192.74,
+      "end": 193.2
+    },
+    {
+      "word": "meteor.",
+      "start": 193.2,
+      "end": 193.54
+    },
+    {
+      "word": "Mending",
+      "start": 193.86,
+      "end": 194.52
+    },
+    {
+      "word": "duitnya",
+      "start": 194.52,
+      "end": 194.94
+    },
+    {
+      "word": "gua",
+      "start": 194.94,
+      "end": 195.08
+    },
+    {
+      "word": "beliin",
+      "start": 195.08,
+      "end": 195.36
+    },
+    {
+      "word": "mi.",
+      "start": 195.36,
+      "end": 195.56
+    },
+    {
+      "word": "600",
+      "start": 196.02,
+      "end": 196.46
+    },
+    {
+      "word": "bungkus.",
+      "start": 196.46,
+      "end": 197.14
+    },
+    {
+      "word": "Minimal",
+      "start": 197.5,
+      "end": 198.0
+    },
+    {
+      "word": "mi",
+      "start": 198.0,
+      "end": 198.24
+    },
+    {
+      "word": "-nya",
+      "start": 198.24,
+      "end": 198.38
+    },
+    {
+      "word": "gak",
+      "start": 198.38,
+      "end": 198.52
+    },
+    {
+      "word": "pernah",
+      "start": 198.52,
+      "end": 198.74
+    },
+    {
+      "word": "nolak",
+      "start": 198.74,
+      "end": 199.02
+    },
+    {
+      "word": "gua.",
+      "start": 199.02,
+      "end": 199.24
+    },
+    {
+      "word": "Subscribe.",
+      "start": 199.74,
+      "end": 200.02
+    },
+    {
+      "word": "Gratis",
+      "start": 200.66,
+      "end": 201.0
+    },
+    {
+      "word": "kan?",
+      "start": 201.0,
+      "end": 201.14
+    },
+    {
+      "word": "Gratis",
+      "start": 201.52,
+      "end": 201.92
+    },
+    {
+      "word": "kan?",
+      "start": 201.92,
+      "end": 202.08
+    }
+  ],
+  "chunks": [
+    [
+      0.0,
+      6.12,
+      "Gua bayar asuransi 150 ribu sebulan, setahun 1,8 juta."
+    ],
+    [
+      6.76,
+      11.58,
+      "Pas gua sakit terus klaim, ditolak. Semuanya ditolak."
+    ],
+    [
+      12.46,
+      16.34,
+      "Tenang, Mas Pico, semua dicover. Sakit dicover."
+    ],
+    [
+      16.78,
+      19.66,
+      "Kecelakaan dicover. Hp jatoh dicover."
+    ],
+    [
+      20.42,
+      23.9,
+      "Beneran semua. Kalau gua jatoh dari kasur, dicover."
+    ],
+    [
+      24.52,
+      28.28,
+      "Kalau gua kesandung kabel, dicover. Pokoknya semua."
+    ],
+    [
+      28.28,
+      35.98,
+      "Wah, murah. Preminya berapa? Cuma 150 ribu sebulan. Lebih murah dari jajan lo."
+    ],
+    [
+      36.64,
+      38.62,
+      "Gua tanda tangan. Mana kontraknya?"
+    ],
+    [
+      39.42,
+      42.92,
+      "Halo mbak, gua mau klaim. Gua demam berobat 500 ribu."
+    ],
+    [
+      43.48,
+      48.0,
+      "Mohon maaf, klaim bapak ditolak. Penyakit bapak masuk masa tunggu 30 hari."
+    ],
+    [
+      48.36,
+      49.84,
+      "Bapak sakit di hari ke 29."
+    ],
+    [
+      50.76,
+      53.86,
+      "Hari ke 29? Kurang sehari."
+    ],
+    [
+      54.56,
+      56.74,
+      "Betul pak. Syarat dan ketentuan berlaku."
+    ],
+    [
+      56.74,
+      59.92,
+      "Mbak, demam gua ga bisa disuruh nunggu sehari lagi."
+    ],
+    [
+      60.42,
+      63.26,
+      "Silahkan sakit lagi besok pak. Besok sudah hari ke 30."
+    ],
+    [
+      63.94,
+      69.72,
+      "Oke, gua hitung-hitung dulu. Premi 150 ribu kali 12 bulan."
+    ],
+    [
+      70.02,
+      76.48,
+      "Sama dengan 1,8 juta setahun. 1,8 juta itu 600 bungkus mi."
+    ],
+    [
+      77.0,
+      83.28,
+      "Sebulan 150 ribu itu 50 bungkus mi. Terus, hape gua jatoh layar retak."
+    ],
+    [
+      83.28,
+      85.8,
+      "2 juta. Gua klaim. Ditolak."
+    ],
+    [
+      86.3,
+      89.54,
+      "Kerusakan akibat kelalayan sendiri. Kelalayan."
+    ],
+    [
+      90.0,
+      93.68,
+      "Hape nya jatoh dari sakum, bak. Itu definisi kelalayan pak."
+    ],
+    [
+      94.22,
+      97.24,
+      "Terus motor gua lecet. Gua klaim. Ditolak."
+    ],
+    [
+      97.64,
+      101.26,
+      "Lecet bukan kecelakaan. Jadi apa yang bisa diklaim?"
+    ],
+    [
+      102.2,
+      105.28,
+      "Oke, sakit lagi besok. Hari ke 30."
+    ],
+    [
+      105.88,
+      110.12,
+      "Gua atur. Gua ke hujanan. Minum es. Begadang semalaman."
+    ],
+    [
+      110.12,
+      113.16,
+      "Hah? Gua udah usaha. Kok malah sehat?"
+    ],
+    [
+      113.68,
+      116.9,
+      "Halombak. Hari ini hari ke 30. Gua demam. Klaim."
+    ],
+    [
+      117.56,
+      120.18,
+      "Ditolak. Sakit karena hujan tidak termasuk."
+    ],
+    [
+      120.56,
+      123.52,
+      "Hujan? Terus sakit yang termasuk itu sakit karena apa?"
+    ],
+    [
+      123.88,
+      127.62,
+      "Sakit karena disuruh. Silahkan baca halaman 47, pak."
+    ],
+    [
+      128.58,
+      131.28,
+      "Ini yang dicover cuma 2 halaman."
+    ],
+    [
+      131.8,
+      135.24,
+      "Yang nggak dicover 48 halaman."
+    ],
+    [
+      135.24,
+      140.54,
+      "Tidak termasuk. Sakit karena hujan. Sakit karena panas."
+    ],
+    [
+      141.0,
+      144.2,
+      "Sakit karena begadang. Kecelakaan karena lupa."
+    ],
+    [
+      144.76,
+      146.96,
+      "Dan sakit karena hari senin."
+    ],
+    [
+      147.6,
+      149.32,
+      "Oke, gua coba klaim yang lain."
+    ],
+    [
+      149.78,
+      152.24,
+      "Tanaman gua layu. Klaim. Ditolak."
+    ],
+    [
+      152.6,
+      153.88,
+      "Tanaman bukan tertanggung."
+    ],
+    [
+      154.52,
+      157.16,
+      "Helm gua ilang. Klaim. Ditolak."
+    ],
+    [
+      157.62,
+      160.34,
+      "Hilang bukan rusak. Sandal gua putus."
+    ],
+    [
+      160.78,
+      164.02,
+      "Klaim. Ditolak. Sandal jepit tidak termasuk."
+    ],
+    [
+      164.02,
+      166.66,
+      "Terus gua harus ngapain biar bisa klaim."
+    ],
+    [
+      167.34,
+      169.96,
+      "Terus apa yang beneran dicover?"
+    ],
+    [
+      170.54,
+      176.64,
+      "Ada dong kalo Mas Pico ketabrak meteor di hari Selasa pas bulan Purnama."
+    ],
+    [
+      177.2,
+      180.4,
+      "Terus premi gua 1,8 juta kemana?"
+    ],
+    [
+      181.24,
+      182.72,
+      "Buat operasional, Mas."
+    ],
+    [
+      183.56,
+      187.56,
+      "Oh iya, komisi saya sudah cair. Terima kasih, Mas Pico."
+    ],
+    [
+      188.52,
+      191.48,
+      "Jadi gua bayar 1,8 juta setahun."
+    ],
+    [
+      191.62,
+      193.54,
+      "Buat didoain gak ketabrak meteor."
+    ],
+    [
+      193.86,
+      195.56,
+      "Mending duitnya gua beliin mi."
+    ],
+    [
+      196.02,
+      199.24,
+      "600 bungkus. Minimal mi-nya gak pernah nolak gua."
+    ],
+    [
+      199.74,
+      202.08,
+      "Subscribe. Gratis kan? Gratis kan?"
+    ]
+  ]
+}
