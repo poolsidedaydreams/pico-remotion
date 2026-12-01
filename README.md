@@ -49,7 +49,6 @@ exhausted). Narration script:
 
 - Episode scripts (naskah) are intentionally NOT in this repo — this repo
   holds character/animation code only.
-- The Pico puppet asset files (model sheet + separated PNG parts) live
-  separately — they are built in the animation chat and are not in this
-  repo yet.
-- This repo is private. The owner can flip it public later if wanted.
+- The Pico puppet asset files (model sheet + separated PNG parts) live in
+  `puppet/` — see `puppet/README-puppet.md` for the full part list and
+  anchor points.
