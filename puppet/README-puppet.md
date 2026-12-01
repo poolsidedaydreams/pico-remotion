@@ -135,10 +135,17 @@ lalu jalankan ulang — semua aset ikut berubah konsisten.
 
 - Depan: portingan 1:1 dari `rig.tsx` (bentuk + warna + parameter
   ekspresi). Sudah dicocokkan dengan frame episode 6.
-- Samping & belakang: **turunan** — rig Remotion hanya punya tampak depan.
-  Dibuat dari bentuk + palet yang sama (hood diprofilkan, wajah geser ke
-  kanan, 1 mata; belakang = hood polos + jahitan tengah). Garis vertikal
-  di belakang itu jahitan hoodie, bukan cacat.
+- Samping: **turunan yang digambar ulang sebagai profil** — rig Remotion
+  hanya punya tampak depan. Hood membulat dengan bukaan wajah di sisi depan
+  (wajah di dalam bukaan, dibingkai rim hood); torso profil (punggung
+  membulat, dada sedikit maju, saku + tali tetap kelihatan); kedua kaki
+  TUMPANG TINDIH tanpa celah pinggul (kaki jauh jeans lebih gelap `#35557f`,
+  varian shading dari Jeans — tidak masuk strip WARNA); kedua sepatu
+  menghadap depan, yang jauh sedikit di belakang; satu lengan tampak.
+  (Revisi 1 Des 2026: versi pertama kakinya terpisah dengan celah di
+  pinggul sehingga tampak cacat — sudah diperbaiki.)
+- Belakang: **turunan** — hood polos + jahitan tengah. Garis vertikal di
+  belakang itu jahitan hoodie, bukan cacat.
 - Air mata (nangis) dan mata tertutup: **tambahan** — rig tidak punya
   bentuknya (blink di rig hanya mengecilkan mata jadi titik). Bentuk
   tetesnya sama dengan tetes keringat rig.

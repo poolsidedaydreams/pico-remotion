@@ -30,6 +30,7 @@ FONT_BOLD = '/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf'
 SKIN = '#f4f6fb'       # wajah / tangan
 HOODIE = '#17171c'     # hood + hoodie + lengan
 PANTS = '#3d5f93'      # jeans
+PANTS_DARK = '#35557f'  # jeans kaki jauh (profil) — varian gelap PANTS
 SHOE = '#ffffff'
 SHOE_LINE = '#9aa3b5'
 SOLE = '#c7ccd6'
@@ -222,23 +223,40 @@ EXPR_LABEL = {
 # ---- Tampak samping & belakang ----
 # Rig Remotion hanya punya tampak depan. Samping/belakang di bawah ini DITURUNKAN
 # dari bentuk + palet yang sama (bukan dari rig) — didokumentasikan di README.
+# Samping digambar ulang sebagai profil beneran: kaki tumpang tindih (tanpa
+# celah pinggul), sepatu menghadap depan, wajah di dalam bukaan hood.
 def head_side_svg():
-    """Profil menghadap kanan: hood sama, wajah geser ke kanan, 1 mata."""
+    """Profil menghadap kanan: hood membulat, bukaan wajah di sisi depan.
+
+    Wajah DI DALAM bukaan: elips wajah = bentuk bukaan itu sendiri, lalu
+    lipatan hood (crescent gelap) menutupi sepertiga kiri wajah sehingga
+    wajah terbaca tersembunyi di balik hood — bukan oval putih yang
+    ditempel di pinggir hood.
+    """
     return ''.join([
-        # hood profil
-        f'<path d="M-58,-50 C-70,-136 30,-142 52,-58 C56,-18 36,8 0,8 '
-        f'C-36,8 -52,-10 -58,-50 Z" fill="{HOODIE}" stroke="{HOOD_LINE}" '
-        f'stroke-width="2" />',
-        f'<ellipse cx="10" cy="-52" rx="42" ry="48" fill="{INNER}" />',
-        f'<ellipse cx="16" cy="-50" rx="32" ry="44" fill="{SKIN}" />',
-        f'<ellipse cx="8" cy="-62" rx="20" ry="12" fill="#ffffff" opacity="0.65" />',
-        f'<ellipse cx="26" cy="-56" rx="11" ry="14" fill="{EYE}" />',
-        f'<circle cx="22" cy="-61" r="3.2" fill="#fff" />',
-        f'<line x1="15" y1="-76" x2="37" y2="-76" stroke="{BROW}" '
+        # siluet hood profil (punggung kiri membulat, depan kanan ke dagu)
+        f'<path d="M-58,-50 C-70,-136 30,-142 52,-58 C58,-28 52,-4 38,4 '
+        f'C20,10 -20,10 -40,6 C-52,-2 -56,-22 -58,-50 Z" '
+        f'fill="{HOODIE}" stroke="{HOOD_LINE}" stroke-width="2" />',
+        # bayangan dalam bukaan (cincin gelap di sekeliling wajah)
+        f'<ellipse cx="18" cy="-52" rx="33" ry="46" fill="{INNER}" />',
+        # wajah = elips bukaan
+        f'<ellipse cx="20" cy="-52" rx="30" ry="42" fill="{SKIN}" />',
+        f'<ellipse cx="13" cy="-62" rx="20" ry="12" fill="#ffffff" '
+        f'opacity="0.65" />',
+        # tepi bukaan: rim hood (busur gelap selebar rata di tepi kiri bukaan,
+        # ujung membulat — BUKAN crescent isi, supaya tidak jadi bilah)
+        f'<path d="M20,-94 A30,42 0 0 0 20,-10" stroke="{HOODIE}" '
+        f'stroke-width="9" fill="none" stroke-linecap="round" />',
+        # 1 mata + alis pendek + blush + senyum kecil (di dalam bukaan)
+        f'<ellipse cx="30" cy="-56" rx="10" ry="13.5" fill="{EYE}" />',
+        f'<circle cx="26" cy="-61" r="3.2" fill="#fff" />',
+        f'<line x1="21" y1="-76" x2="35" y2="-74" stroke="{BROW}" '
         f'stroke-width="4" stroke-linecap="round" />',
-        f'<ellipse cx="34" cy="-36" rx="7" ry="4" fill="{BLUSH}" opacity="0.4" />',
-        f'<path d="M22,-28 Q30,-23 38,-28" stroke="{MOUTH_C}" stroke-width="3.5" '
-        f'fill="none" stroke-linecap="round" />',
+        f'<ellipse cx="39" cy="-38" rx="6.5" ry="4" fill="{BLUSH}" '
+        f'opacity="0.4" />',
+        f'<path d="M27,-28 Q34,-23 41,-28" stroke="{MOUTH_C}" '
+        f'stroke-width="3.5" fill="none" stroke-linecap="round" />',
     ])
 
 
@@ -253,6 +271,62 @@ def head_back_svg():
         f'<path d="M-24,-118 Q0,-102 24,-118" stroke="#000000" stroke-width="3" '
         f'fill="none" opacity="0.25" />',
     ])
+
+
+def torso_side_svg():
+    """Hoodie profil menghadap kanan: punggung membulat, dada sedikit maju,
+    saku + tali tetap kelihatan dari samping. BUKAN squash torso depan."""
+    return ''.join([
+        # siluet hoodie profil
+        f'<path d="M-14,-95 C-26,-78 -28,-38 -24,12 L20,12 C24,-28 22,-68 '
+        f'12,-95 Z" fill="{HOODIE}" stroke="{HOODIE_LINE}" stroke-width="2" />',
+        # saku kanguru (sisi depan bawah)
+        f'<path d="M0,-24 C10,-20 16,-16 16,-8 L14,4 C8,8 2,7 0,1 '
+        f'C-2,-8 -2,-16 0,-24 Z" fill="{POCKET}" />',
+        # tali hoodie (menggantung di dada)
+        f'<line x1="7" y1="-92" x2="5" y2="-60" stroke="{STRING}" '
+        f'stroke-width="3" stroke-linecap="round" />',
+        f'<line x1="13" y1="-92" x2="15" y2="-60" stroke="{STRING}" '
+        f'stroke-width="3" stroke-linecap="round" />',
+    ])
+
+
+def shoe_side_svg():
+    """Sneakers profil menghadap kanan (ujung depan di +x)."""
+    return ''.join([
+        f'<path d="M-13,6 L-13,-1 Q-12,-7 -5,-7 L8,-7 Q22,-7 26,-1 '
+        f'Q28,3 25,6 Z" fill="{SHOE}" stroke="{SHOE_LINE}" '
+        f'stroke-width="2.5" />',
+        f'<rect x="-13" y="6" width="40" height="4" rx="2" fill="{SOLE}" />',
+    ])
+
+
+def leg_side_svg():
+    """Dua kaki profil menghadap kanan, TUMPANG TINDIH (tanpa celah pinggul).
+
+    Kaki jauh (belakang): jeans lebih gelap, offset ke belakang.
+    Kaki depan: jeans biasa. Blok pinggul menyatukan keduanya; hem hoodie
+    menutupi sambungan atas. Kedua sepatu menghadap depan, yang jauh
+    sedikit di belakang.
+    """
+    parts = []
+    # blok pinggul (di balik torso, tampak di bawah hem sebagai jeans)
+    parts.append(
+        f'<rect x="-16" y="-2" width="34" height="20" rx="7" '
+        f'fill="{PANTS}" />')
+    # kaki jauh (belakang, lebih gelap) + sepatunya
+    parts.append(
+        f'<path d="M-2,6 L-4,80" stroke="{PANTS_DARK}" '
+        f'stroke-width="24" stroke-linecap="round" fill="none" />')
+    parts.append(
+        f'<g transform="translate(-4,88)">{shoe_side_svg()}</g>')
+    # kaki depan + sepatunya
+    parts.append(
+        f'<path d="M8,6 L8,82" stroke="{PANTS}" stroke-width="24" '
+        f'stroke-linecap="round" fill="none" />')
+    parts.append(
+        f'<g transform="translate(8,90)">{shoe_side_svg()}</g>')
+    return ''.join(parts)
 
 
 def torso_back_svg():
@@ -279,13 +353,9 @@ def full_body_svg(view='front', expr='netral'):
     if view == 'side':
         head = (f'<g transform="translate(0,-89) scale(1.22)">'
                 f'{head_side_svg()}</g>')
-        torso = f'<g transform="scale(0.62,1)">{torso_svg()}</g>'
-        # kaki profil: belakang geser -7, depan utuh; lengan depan 1 buah
-        leg_back = leg_svg('L').replace('translate(', 'translate(')  # sama
-        # gambar kaki belakang digeser kiri 7 unit
-        leg_b = ('<g transform="translate(-7,0)">'
-                 + leg_svg('L') + '</g>')
-        leg_f = leg_svg('R')
+        torso = torso_side_svg()
+        legs = leg_side_svg()
+        # lengan dekat (1 buah, di sisi depan badan); yang jauh disembunyikan
         sh, aS, aE = (24, -85), 0.12, 0.15
         el = pt(sh[0], sh[1], aS, UPPER)
         hd = pt(el[0], el[1], aS + aE, FORE)
@@ -297,7 +367,7 @@ def full_body_svg(view='front', expr='netral'):
             f'<circle cx="{f(hd[0])}" cy="{f(hd[1])}" r="{HAND}" '
             f'fill="{SKIN}" stroke="{HAND_LINE}" stroke-width="2" />',
         ])
-        return ('<g>' + leg_b + leg_f + arm + torso + head + '</g>',
+        return ('<g>' + legs + arm + torso + head + '</g>',
                 (-120, -270, 240, 385))
     # back
     head = (f'<g transform="translate(0,-89) scale(1.22)">'
